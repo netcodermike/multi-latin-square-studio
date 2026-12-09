@@ -25,3 +25,5 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+For imported boards with repeats, expand the validation details to see the exact row, column and cells behind each highlighted conflict.
